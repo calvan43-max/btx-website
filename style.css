@@ -1,3 +1,10 @@
+@font-face {
+  font-family: "Bebas Neue";
+  src: url("fonts/BebasNeue-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+
 :root {
   --navy: #0B1420;
   --navy-header: #1B2838;
@@ -7,6 +14,7 @@
   --text: #F5F5F5;
   --muted: #9AA0A6;
   --gold: #D4A843;
+  --brand-font: "Bebas Neue", "Arial Narrow", Impact, sans-serif;
 }
 
 * { box-sizing: border-box; }
@@ -43,10 +51,13 @@ header {
 }
 
 .logo {
-  font-size: 22px;
-  font-weight: 800;
+  font-family: var(--brand-font);
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 1;
   color: var(--gold);
-  letter-spacing: 0.5px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
 }
 
 nav a {
@@ -67,13 +78,22 @@ main {
 }
 
 h1 {
-  font-size: 32px;
+  font-family: var(--brand-font);
+  font-size: 46px;
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: 1px;
+  text-transform: uppercase;
   margin-top: 0;
   color: var(--text);
 }
 
 h2 {
-  font-size: 22px;
+  font-family: var(--brand-font);
+  font-size: 30px;
+  font-weight: 400;
+  letter-spacing: 1px;
+  text-transform: uppercase;
   color: var(--gold);
   margin-top: 40px;
   border-bottom: 1px solid var(--border);
